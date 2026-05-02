@@ -1,0 +1,46 @@
+.nav-item {
+    margin-left: 200px;
+    padding: 10px 10px;
+    border-radius: 30px;
+    transition: .8s ease;
+}
+.nav-item :hover{
+   background-color: rgb(71, 207, 17);
+}
+
+.nav-item:hover a {
+    color: rgb(147, 222, 127);
+    border-radius: 50px;
+}
+
+.nav-item a {
+    font-size: 25px;
+    font-weight: 600;
+}
+/* .i{
+  margin-right: 200px;
+} */
+ .text_justify{
+    text-align: justify;
+ }
+.c:hover{
+    color: rgb(135, 65, 65);
+    /* border: 3px greenyellow; */
+    background-color: rgba(75, 235, 75, 0.364);
+  
+
+}
+.b{
+    background-color: green;
+}
+
+.inter{
+   height: 900px;
+  
+
+   
+
+}
+.im{
+    height: 650px;
+}
